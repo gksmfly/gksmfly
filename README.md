@@ -12,7 +12,7 @@ Undergraduate in Computer Software at Korean Bible University (expected Feb. 202
 
 ## 📄 Publications
 
-Contract Clause Risk Prediction via Forward-Backward Consistency Check<br>
+**Contract Clause Risk Prediction via Forward-Backward Consistency Check**<br>
 Seoyeon Kim, Wonbin Kim* · KAICTS 2026, pp. 176–177 (May 2026)
 
 ## 🏢 Experience
