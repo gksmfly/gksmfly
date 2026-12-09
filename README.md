@@ -18,19 +18,6 @@ I'm an undergraduate student at Korean Bible University, interested in making LL
 
 ---
 
-## 🔬 Projects
-
-| Project | Summary | Period |
-|:---|:---|:---:|
-| **Conflict-Aware VLM**<br>Team Leader | Probing whether VLMs internally detect chart–text conflicts | 2026.09 – Present |
-| [**ContractRisk-Guard**](https://github.com/gksmfly/ContractRisk-Guard)<br>Individual | LLM label filtering (FB-Check) and Korean contract risk classification | 2026.03 – Present |
-| [**Snap-Sight**](https://github.com/SKT-FLY-AI-Challenger-9/Snap-Sight)<br>Backend | FastAPI backend for a camera assistant for blind and low-vision users | 2026.08 |
-| [**R&D CoopGraph**](https://github.com/gksmfly/RnD_CoopGraph)<br>Team Leader | LightRAG knowledge graph over national R&D project documents | 2026.05 |
-| [**SmartCan**](https://github.com/gksmfly/smartcan)<br>Team Member | IoT system that detects and corrects fill-level errors | 2025.11 – 2025.12 |
-| [**Insurance AI**](https://github.com/gksmfly/insurance_ai)<br>Team Leader | RAG-based Q&A over insurance policies | 2025.10 |
-
----
-
 ## 📄 Publications
 
 **Contract Clause Risk Prediction via Forward-Backward Consistency Check**<br>
@@ -50,13 +37,6 @@ A three-stage verification mechanism that filters ungrounded labels from LLM-gen
 
 ---
 
-## 🎓 Education
-
-**Korean Bible University**, B.S. in Computer Software, School of AI Convergence<br>
-Mar. 2023 – Expected Feb. 2027 · Nano-degree in Machine Learning Practice (2026.08)
-
----
-
 ## 🏆 Awards & Certification
 
 | Date | Title | Issuer |
@@ -64,6 +44,19 @@ Mar. 2023 – Expected Feb. 2027 · Nano-degree in Machine Learning Practice (20
 | 2026.09 | Excellence Award, Individual Category | SKT FLY AI Challenger (9th) |
 | 2025.11 | Gold Prize | 20th KBU President's Cup AI Convergence Competition |
 | 2025.06 | Industrial Engineer Information Processing | HRD Service of Korea |
+
+---
+
+## 🔬 Projects
+
+| Project | Summary | Period |
+|:---|:---|:---:|
+| **Conflict-Aware VLM**<br>Team Leader | Probing whether VLMs internally detect chart–text conflicts | 2026.09 – Present |
+| [**ContractRisk-Guard**](https://github.com/gksmfly/ContractRisk-Guard)<br>Individual | LLM label filtering (FB-Check) and Korean contract risk classification | 2026.03 – Present |
+| [**Snap-Sight**](https://github.com/SKT-FLY-AI-Challenger-9/Snap-Sight)<br>Backend | FastAPI backend for a camera assistant for blind and low-vision users | 2026.08 |
+| [**R&D CoopGraph**](https://github.com/gksmfly/RnD_CoopGraph)<br>Team Leader | LightRAG knowledge graph over national R&D project documents | 2026.05 |
+| [**SmartCan**](https://github.com/gksmfly/smartcan)<br>Team Member | IoT system that detects and corrects fill-level errors | 2025.11 – 2025.12 |
+| [**Insurance AI**](https://github.com/gksmfly/insurance_ai)<br>Team Leader | RAG-based Q&A over insurance policies | 2025.10 |
 
 ---
 
