@@ -30,7 +30,7 @@ A three-stage verification mechanism that filters ungrounded labels from LLM-gen
 
 | Organization | Role | Period |
 |:---|:---|:---:|
-| NLP-based Online Expressive Writing Emotion Analysis Platform | Research Assistant | 2026.09 – Present |
+| NLP-based Online Expressive Writing Emotion Analysis Platform | Research Assistant | 2026.09 – 2026.10 |
 | SKT FLY AI Challenger (9th) | Trainee | 2026.06 – 2026.09 |
 | BOAZ, Big Data Analytics Club | Core Member, Analytics Division (26th) | 2026.01 – Present |
 | INSIGHT Lab | Undergraduate Researcher (LLM/RAG seminars) | 2026.01 – 2026.06 |
