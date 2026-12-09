@@ -43,4 +43,7 @@ Seoyeon Kim, Wonbin Kim* · KAICTS 2026, pp. 176–177 (May 2026)
 
 ## 📫 Contact
 
-<a href="mailto:gimhaneul24@gmail.com">Email</a> · <a href="https://velog.io/@gksmfly">Velog</a>
+## 📫 Contact
+
+<a href="mailto:gimhaneul24@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://velog.io/@gksmfly"><img src="https://img.shields.io/badge/Velog-20C997?style=flat-square&logo=velog&logoColor=white" alt="Velog"></a>
