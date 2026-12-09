@@ -1,10 +1,8 @@
-<h1 align="center">Seoyeon Kim</h1>
-<p align="center">Undergraduate Researcher · Reliable LLM/VLM Systems</p>
-<p align="center">
-  <a href="mailto:gimhaneul24@gmail.com">Email</a> · <a href="https://velog.io/@gksmfly">Velog</a>
-</p>
+# Seoyeon Kim
 
-## About
+Undergraduate Researcher · Reliable LLM/VLM Systems
+
+## 👩‍💻 About
 
 Undergraduate in Computer Software at Korean Bible University (expected Feb. 2027), interested in making LLM and VLM systems more reliable: how they ground answers in evidence, and how to verify the data they learn from.
 
@@ -12,24 +10,24 @@ Undergraduate in Computer Software at Korean Bible University (expected Feb. 202
 - **Knowledge-Centric AI**: knowledge graphs, document retrieval, multi-hop reasoning
 - **Data-Centric AI**: label noise detection, annotation reliability and quality
 
-## Publications
+## 📄 Publications
 
 Contract Clause Risk Prediction via Forward-Backward Consistency Check<br>
 Seoyeon Kim, Wonbin Kim* · KAICTS 2026, pp. 176–177 (May 2026)
 
-## Experience
+## 🏢 Experience
 
 - NLP-based Online Expressive Writing Emotion Analysis Platform · Research Assistant · 2026.09 – Present
 - SKT FLY AI Challenger (9th) · Trainee · 2026.06 – 2026.09
 - BOAZ, Big Data Analytics Club · Core Member · 2026.01 – Present
 - INSIGHT Lab · Undergraduate Researcher · 2026.01 – 2026.06
 
-## Awards
+## 🏆 Awards
 
 - 2026.09 · Excellence Award, Individual Category · SKT FLY AI Challenger (9th)
 - 2025.11 · Gold Prize · 20th KBU President's Cup AI Convergence Competition
 
-## Skills
+## 🛠 Skills
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-003B57?style=flat-square&logo=postgresql&logoColor=white)
@@ -44,4 +42,5 @@ Seoyeon Kim, Wonbin Kim* · KAICTS 2026, pp. 176–177 (May 2026)
 ![Azure](https://img.shields.io/badge/Azure-0089D6?style=flat-square&logo=microsoftazure&logoColor=white)
 
 ## 📫 Contact
-Email: gimhaneul24@gmail.com
+
+<a href="mailto:gimhaneul24@gmail.com">Email</a> · <a href="https://velog.io/@gksmfly">Velog</a>
