@@ -6,7 +6,6 @@
   <a href="https://velog.io/@gksmfly">Velog</a>
 </p>
 
----
 
 ## 👩‍💻 About
 
